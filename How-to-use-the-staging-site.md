@@ -1,6 +1,8 @@
 # How to use the staging site
 
-The staging site is where theme changes get tried before they go live. See [ADR-0003](ADR%E2%80%900003-Staging-as-subfolder-install-sharing-the-database) for why it is set up this way.
+The staging site is where theme changes get tried before they go live. See [ADR-0004](ADR%E2%80%900004-Staging-as-subfolder-install-sharing-the-database) for why it is set up this way.
+
+Getting access for the first time or editing the theme? See [How to get access to staging](How-to-get-access-to-staging) and [How to edit the theme on staging](How-to-edit-the-theme-on-staging).
 
 ## Where it is
 - Staging: https://midhudsonmisfits.com/staging/4272/wp-admin/
