@@ -12,10 +12,10 @@ Never put passwords, login links or recovery codes in this wiki, in issues, or i
 ## Log in and check where you are
 1. Open the staging admin address you were given and log in with your own account.
 2. Look at the top bar. A red "Staging Environment" label means you are on staging. If you do not see it, stop and check the address.
-3. Visitors who are not logged in as admins cannot see staging. Logged in, you see a red banner saying the site preview is not live.
+3. In Live Preview, a red banner says the site preview is not live and only admins can see it.
 
 ## Look at the theme without changing the site
-The Mid-Hudson Misfits theme is installed on staging but not activated, so the staging site still looks the old way. To see the theme, use **Live Preview**. WordPress shows a Live Preview link after you upload the theme, and the theme's entry under Appearance, Themes has one too. Preview does not change anything for visitors.
+The Mid-Hudson Misfits theme is installed on staging but not activated, so staging keeps using its current theme (Twenty Twenty-Five). To see the theme, use **Live Preview**. WordPress shows a Live Preview link after you upload the theme, and the theme's entry under Appearance, Themes has one too. Preview does not change anything for visitors.
 
 Do not click **Activate** without checking with Shauna first.
 
