@@ -11,9 +11,10 @@ Architecture decision records. One page per decision, numbered in order, never d
 | ADR | Decision | Status |
 | --- | --- | --- |
 | [ADR-0000](ADR%E2%80%900000-template) | Template | n/a |
-| [ADR-0001](ADR%E2%80%900001-AI-crawler-policy) | Allow AI search, block anything tied to AI training | Accepted |
-| [ADR-0002](ADR%E2%80%900002-Standalone-block-theme) | Standalone blank block theme, not a Twenty Twenty-Five child theme | Accepted |
-| [ADR-0003](ADR%E2%80%900003-Staging-as-subfolder-install-sharing-the-database) | Staging is a subfolder install that shares the live database with its own table prefix | Accepted |
+| [ADR-0001](ADR%E2%80%900001-WordPress-at-HostGator) | Build the site on WordPress at HostGator | Proposed |
+| [ADR-0002](ADR%E2%80%900002-AI-crawler-policy) | Allow AI search, block anything tied to AI training | Accepted |
+| [ADR-0003](ADR%E2%80%900003-Standalone-block-theme) | Standalone blank block theme, not a Twenty Twenty-Five child theme | Accepted |
+| [ADR-0004](ADR%E2%80%900004-Staging-as-subfolder-install-sharing-the-database) | Staging is a subfolder install that shares the live database with its own table prefix | Accepted |
 
 ## Conventions
 - Page names: `ADR-NNNN-Short-title` for decisions, `How-to-...` for guides.
