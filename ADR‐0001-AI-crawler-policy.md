@@ -24,3 +24,7 @@ Allow AI search and search engines. Block anything tied to AI training. Block at
 - `meta-externalfetcher` (user-initiated Meta AI lookups) is blocked for now and can be revisited.
 - Meta says it may ignore robots.txt, so the Cloudflare rule is the control that actually enforces the block.
 - Not yet tested with live requests per user agent. Recheck crawler names on Meta's crawler documentation before launch, since they change.
+- The theme adds `noai, noimageai` to the robots meta tag and an `X-Robots-Tag: noai, noimageai` header (`functions.php`). These are requests that some crawlers honor, not enforcement. The Cloudflare rule stays the enforcing control.
+- Theme images are served web-sized, with copyright text embedded in EXIF ("Not licensed for AI training"). Future images get the same metadata before they are added to `assets/images`.
+- Glaze, Nightshade and Mist were considered and not adopted: they target artwork style mimicry rather than photo scraping, and have been bypassed.
+- Open: optional Cloudflare hotlink protection; confirm CLARKSHOTS1's photo license and consent for people shown. Tracked in issue #8.
