@@ -1,4 +1,4 @@
-# ADR-0003 Staging as subfolder install sharing the database
+# ADR-0004 Staging as subfolder install sharing the database
 
 - Status: Accepted
 - Date: 2026-11-23
@@ -20,5 +20,5 @@ Use the HostGator staging feature. Staging is a subfolder install of WordPress o
 - Staging runs in a subfolder of the live domain. A root .htaccess rewrite maps the real domain into the folder the site was provisioned in, so the staging URL path has to resolve through that rewrite.
 - Staging siteurl has to point at the real domain's staging path or wp-admin logins redirect to production. "Clone to staging" resets it, so recheck after every clone.
 - Do not use "Deploy all changes" from staging to live without checking what it copies. With a shared database it can overwrite live content.
-- Staging must not be indexed. Crawler blocking for staging is in place, and live blocking is covered in ADR-0001.
+- Staging must not be indexed. Crawler blocking for staging is in place, and live blocking is covered in ADR-0002.
 - Properly connecting the real domain to the WordPress site is tracked in #51 and planned for after Jingle Jam.
