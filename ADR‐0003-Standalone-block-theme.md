@@ -1,4 +1,4 @@
-# ADR-0002 Standalone block theme
+# ADR-0003 Standalone block theme
 
 - Status: Accepted
 - Date: 2026-11-23
