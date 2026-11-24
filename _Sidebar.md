@@ -1,6 +1,7 @@
 [Home](Home)
 
 **How-tos**
+- [How the environments differ](How-the-environments-differ)
 - [Get access to staging](How-to-get-access-to-staging)
 - [Edit the theme on staging](How-to-edit-the-theme-on-staging)
 - [Use the staging site](How-to-use-the-staging-site)
