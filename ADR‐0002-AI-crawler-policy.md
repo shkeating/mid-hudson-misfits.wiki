@@ -1,4 +1,4 @@
-# ADR-0001 AI crawler policy
+# ADR-0002 AI crawler policy
 
 - Status: Accepted
 - Date: 2026-11-23
