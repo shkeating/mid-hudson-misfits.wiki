@@ -4,7 +4,7 @@ Documentation, how-tos and decision records for the Misfits website rebuild. The
 
 ## How-tos
 - [How the environments differ](How-the-environments-differ)
-[How to get access to staging](How-to-get-access-to-staging)
+- [How to get access to staging](How-to-get-access-to-staging)
 - [How to edit the theme on staging](How-to-edit-the-theme-on-staging)
 - [How to use the staging site](How-to-use-the-staging-site)
 
