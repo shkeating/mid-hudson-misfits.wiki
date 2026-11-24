@@ -2,10 +2,10 @@
 
 The staging site is where theme changes get tried before they go live. See [ADR-0004](ADR%E2%80%900004-Staging-as-subfolder-install-sharing-the-database) for why it is set up this way.
 
-Getting access for the first time or editing the theme? See [How to get access to staging](How-to-get-access-to-staging) and [How to edit the theme on staging](How-to-edit-the-theme-on-staging).
+New here? See [How the environments differ](How-the-environments-differ), [How to get access to staging](How-to-get-access-to-staging) and [How to edit the theme on staging](How-to-edit-the-theme-on-staging).
 
 ## Where it is
-- Staging: https://midhudsonmisfits.com/staging/4272/wp-admin/
+- Staging: the address Shauna shared with you privately (it is not published here). See [How to get access to staging](How-to-get-access-to-staging).
 - Log in with your own WordPress account. Never share passwords in issues, Slack or this wiki.
 
 ## Day to day
